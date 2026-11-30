@@ -1,0 +1,10 @@
+pandas
+numpy
+geopandas
+movingpandas
+scikit-learn
+matplotlib
+folium
+pyarrow
+jupyter
+numba
