@@ -121,8 +121,13 @@ README.md
   `src/staypoints.py`, `src/places.py`.
 - Method change to document: stay points may not span a GPS gap > 12 h (`max_gap_h`), else
   a logger silent for months produced multi-year "stays".
-- **Next step:** `03_home_work_activity_space.ipynb` (home/work labels, monthly stability,
-  activity space), then `04_uniqueness.ipynb`.
+- Done: `03_home_work_activity_space.ipynb` + `src/activity_space.py`, `src/inference.py`.
+  Home found for 73/92 users, work 72/92; home wins a median 75% of months. Weekend daily r_g
+  1.6 → 2.4 km (Wilcoxon p = 0.033), max distance from home 5.1 → 8.2 km (p < 0.001).
+  Privacy experiments: 1 recorded night finds home within 200 m 57% (2 weeks: 84%); 1 random
+  fix per 12 h still 56%; home + work at 500 m makes 83% of 60 users unique. Section 6 is the
+  "can anonymous data be anonymous / what outside info is needed" discussion (no linkage done).
+- **Next step:** `04_uniqueness.ipynb` (de Montjoye p = 1..6 points; 500 m/1 km/2 km × 1/2/4 h).
 
 ## Key references (student should read and cite)
 - Zheng, Y., Xie, X., Ma, W.-Y. (2010). GeoLife: A collaborative social networking service among
