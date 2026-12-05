@@ -127,7 +127,12 @@ README.md
   Privacy experiments: 1 recorded night finds home within 200 m 57% (2 weeks: 84%); 1 random
   fix per 12 h still 56%; home + work at 500 m makes 83% of 60 users unique. Section 6 is the
   "can anonymous data be anonymous / what outside info is needed" discussion (no linkage done).
-- **Next step:** `04_uniqueness.ipynb` (de Montjoye p = 1..6 points; 500 m/1 km/2 km × 1/2/4 h).
+- Done: `04_uniqueness.ipynb` + `src/uniqueness.py` (16 resolutions: 0.5/1/2/5 km × 1/2/4/12 h;
+  time modes absolute/week/day). Exact-date: p=1 → 84%, p=4 → 98% unique at 500 m × 1 h; still
+  94% at 5 km × 12 h. Weekly-routine knowledge: p=4 → 95% at 500 m × 1 h but 21% at 5 km × 12 h.
+  Crowd-size check (p=2): 99% with 10 users → 95.5% with 92.
+- **Next step:** reproducibility pass (remove raw-coordinate printouts in notebook 01, fresh
+  run 01→04, README, trim requirements, commit), then the paper (due Dec 12).
 
 ## Key references (student should read and cite)
 - Zheng, Y., Xie, X., Ma, W.-Y. (2010). GeoLife: A collaborative social networking service among
